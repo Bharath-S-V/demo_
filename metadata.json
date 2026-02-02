@@ -1,0 +1,8 @@
+{
+  "name": "Tech Serve - Premium Apple & Software Solutions",
+  "description": "A high-end web application for Tech Serve, specializing in premium Apple devices and custom intelligent software solutions with an integrated AI assistant.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
